@@ -1,0 +1,11 @@
+{
+  "name": "itinerary-route-timeline",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "description": "Dependency-free route sampling for itinerary animations.",
+  "license": "UNLICENSED",
+  "engines": { "node": ">=20" },
+  "exports": "./index.mjs",
+  "scripts": { "test": "node --test" }
+}
